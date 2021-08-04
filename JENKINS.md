@@ -1,5 +1,12 @@
 ## Instalación 
 
+* Necesario tener instalado JAVA 11 : https://www.techspot.com/downloads/5553-java-jdk.html
+* Descargar Jenkins : https://www.jenkins.io/download/
+* Ejecutar: java –jar Jenkins.war (Se arranca en Localhost:8080)
+* Si te pide datos entrada
+ > User: admin
+ > Pass: la contraseña esa larga(C:\Users\NombreUsuario\.jenkins\secrets\initialAdminPassword)
+
 ## JOBS
 
 ## Monitorización de cambios en proyectos
