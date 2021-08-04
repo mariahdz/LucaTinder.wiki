@@ -5,6 +5,7 @@
 * Ejecutar: java –jar Jenkins.war (Se arranca en Localhost:8080)
 * Si te pide datos entrada
  > User: admin
+ > 
  > Pass: la contraseña esa larga(C:\Users\NombreUsuario\.jenkins\secrets\initialAdminPassword)
 
 ## JOBS
