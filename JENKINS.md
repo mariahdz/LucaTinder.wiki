@@ -2,7 +2,8 @@
 
 * Necesario tener instalado JAVA 11 : https://www.techspot.com/downloads/5553-java-jdk.html
 * Descargar Jenkins : https://www.jenkins.io/download/
-* Ejecutar: java –jar Jenkins.war (Se arranca en Localhost:8080)
+* Ejecutar: 
+ > java –jar Jenkins.war (Se arranca en Localhost:8080)
 * Si te pide datos entrada
  > User: admin
  > 
