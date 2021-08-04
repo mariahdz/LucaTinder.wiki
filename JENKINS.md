@@ -7,7 +7,7 @@
 * Si te pide datos entrada
  > User: admin
  > 
- > Pass: la contraseña esa larga(C:\Users\NombreUsuario\.jenkins\secrets\initialAdminPassword)
+ > Pass: la contraseña esa larga(C:\Users\NombreUsuario\ .jenkins\secrets\initialAdminPassword)
 
 ## JOBS
 
