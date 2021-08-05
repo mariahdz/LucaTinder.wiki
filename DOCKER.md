@@ -6,8 +6,7 @@ Hay dos formas de virtualización, la más actual y recomendada es WSL2
 ## WSL2
 **2.** Descargar WSL2
 
-## HYPER-V (Me rayé y como WSL2 me daba problemas probé con HYPER-V, aunque al final me funcionó con WSL2, pero dejo esto aquí por 
-si a caso)
+## HYPER-V (Me rayé y como WSL2 me daba problemas probé con HYPER-V, aunque al final me funcionó con WSL2, pero dejo esto aquí por si a caso)
 
 Una vez instalado Docker, se reinicia el equipo y al ejecutar la aplicación nos indicará, en caso de no tenerlo, que tenemos que
 **tener habilitado Hyper-V** (La plataforma de virtualización de Microsoft) 
