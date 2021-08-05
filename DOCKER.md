@@ -1,3 +1,5 @@
+INCOMPLETO JEJE
+
 ## Instalación en Windows
 **1.**  [Descargar Docker Desktop for Windows](https://docs.docker.com/docker-for-windows/install/)
 
