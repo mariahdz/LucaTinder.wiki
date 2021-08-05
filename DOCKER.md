@@ -2,7 +2,7 @@
 **1.**  [Descargar Docker Desktop for Windows](https://docs.docker.com/docker-for-windows/install/)
 
 Una vez instalado Docker, se reinicia el equipo y al ejecutar la aplicación nos indicará, en caso de no tenerlo, que tenemos que
-tener habilitado Hyper-V (La plataforma de virtualización de Microsoft) 
+**tener habilitado Hyper-V** (La plataforma de virtualización de Microsoft) 
 
 **2.** Para ello abrimos una ventana de PowerShell en modo administrador y escribimos el siguiente comando :
 
@@ -19,7 +19,18 @@ La explicación anterior y el script que automatiza la instalación de todos los
 
 Se descarga el archivo .zip del enlace y se ejecuta en modo administrador, se instalarán los paquetes y se reiniciará el ordenador.
 
-**4.** Después de la instalación volvemos al paso 2, es decir, ejecutamos el comando en el PowerShell y ahora sí se ejecutará correctamente. 
+**4.** Después de la instalación **volvemos al paso 2**, es decir, ejecutamos el comando en el PowerShell y ahora sí se ejecutará correctamente.
+Hay que reiniciar de nuevo el PC, para que se reflejen los cambios.
+
+**5.** Otro requisito es tener la **virtualización habilitada en la BIOS**, para comprobar que si está habilitada o no,
+abrimos el _Administrador de tareas_ en Windows y comprobamos que está habilitado como en la siguiente imagen ![imagen](https://www.albertopc.com/blog/assets/images/posts/2018-03-13-Habilitar-Hyper-V-en-Windows-10/6%20-%20comprobar%20virtualizacion%20activada.png)
+
+Si no está habilitada, habrá que iniciar el PC en modo BIOS y habilitarlo (En otro momento explicaré cómo se hace, si es necesario jaja)
+
+
+
+
+
 
 
 
