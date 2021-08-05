@@ -14,7 +14,7 @@ de Windows 10 Home, por tema de licencias, está deshabilitado habilitar Hyper-V
 Si vamos al directorio `%SystemRoot%\servicing\Packages\` comprobamos que se encuentran todos los paquetes.
 Y cada uno de ellos se puede instalar con el comando DISM (Deployment Image Servicing and Management)
 
-El script que automatiza la instalación de todos los paquetes y la explicación anterior se encuentran en la sección "Instalar Hyper-V en Windows 10 Home"
+La explicación anterior y el script que automatiza la instalación de todos los paquetes se encuentran en la sección "Instalar Hyper-V en Windows 10 Home"
 [de este enlace](https://www.jasoft.org/Blog/post/como-instalar-hyper-v-en-windows-10-home-edition)
 
 Se descarga el archivo .zip del enlace y se ejecuta en modo administrador, se instalarán los paquetes y se reiniciará el ordenador.
