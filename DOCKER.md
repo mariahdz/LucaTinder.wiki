@@ -39,7 +39,7 @@ Si no está habilitada, habrá que iniciar el PC en modo BIOS y habilitarlo (En 
 
 ______________________________
 
-Funciona con WSL2 solo hay que descargar actualización!
+## ACTUALIZACIÓN DESIREE: Funciona con WSL2 solo hay que descargar actualización!
 
 Comandos iniciales:
 
