@@ -56,8 +56,8 @@ docker/getting-started - the image to use
 
 USO:
 Para hacer una imagen de docker es necesario ir en la consola a la carpeta del proyecto del que queremos hacer la imagen, y poner el siguiente comando:
-**./mvnw clean package**
-// Sirve para crear un archivo .jar sin publicarlo, después vamos al proyecto en el IDE y creamos un nuevo file en la raiz del proyecto que llamaremos dockerfile desde el que se va a montar la imagen, en esta archivo hay que poner:
+**./mvnw clean package** // Sirve para crear un archivo .jar sin publicarlo, después vamos al proyecto en el IDE y creamos un nuevo file en la raiz del proyecto que llamaremos dockerfile desde el que se va a montar la imagen, en esta archivo hay que poner:
+
 **FROM openjdk:11** //hay que mirar que versión de Java estamos usando y ponerlo
 **VOLUME /tmp** //esto siempre igual
 **EXPOSE 2222** //aquí avisar del puerto donde está
