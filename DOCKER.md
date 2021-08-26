@@ -69,6 +69,22 @@ Para hacer una imagen de docker es necesario ir en la consola a la carpeta del p
 
 **ENTRYPOINT ["java", "-jar", "/gestion-usuarios.jar"]**   //los corchetes y las comillas son necesarios, ponemos que estamos con java, el tipo de archivo y finalmente el archivo con la barra.
 
+Una vez hecho esto, volvemos a la consola y ponemos (asumiendo que estamos creando una imagen del servicio de gestión de usuarios):
+
+**docker build -t servicio-gestion-usuarios:v1 .** //Muy importante poner la versión el espacio y el punto.
+
+Con eso creará nuestra imagen, después tenemos que probar a arrancarla con el siguiente comando:
+
+**docker run -p 2222:2222 --name servicio-gestion-usuarios --network springcloud servicio-gestion-usuarios:v1** //estamos poniendo el puerto donde va, el nombre del contenedor, la red de docker donde van a estar todos los servicios subidos a docker, y por último el nombre de la imagen que acabamos de montar con el comando docker build, tener cuidado y escribir exactamente el mismo nombre, si no dará error. 
+
+Una vez hecho esto, tendremos la imagen subida a docker y si queremos hacer cambios, tendremos que volver a realizar todo el proceso y comenzar creando de nuevo el archivo .jar.
+
+En el caso de que estemos usando una BD habrá que subirla también de forma independiente y apuntar desde las properties de nuestro código a la BD que esté subida a docker. En este caso, al intentar hacer un clean package a un servicio con BD que apunta a una BD de docker, nos dará un problema, por eso el primer paso habrá que ejecutarlo de la siguiente manera para que se salte los test que nos dan error:
+
+**./mvnw clean package -DskipTests**
+
+y nos creará el archivo .jar sin problema, después seguimos adelante con los pasos normales.
+
 
 
 
