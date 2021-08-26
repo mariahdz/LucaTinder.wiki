@@ -54,6 +54,16 @@ You'll notice a few flags being used. Here's some more info on them:
 -p 80:80 - map port 80 of the host to port 80 in the container
 docker/getting-started - the image to use
 
+USO:
+Para hacer una imagen de docker es necesario ir en la consola a la carpeta del proyecto del que queremos hacer la imagen, y poner el siguiente comando:
+**./mvnw clean package**
+// Sirve para crear un archivo .jar sin publicarlo, después vamos al proyecto en el IDE y creamos un nuevo file en la raiz del proyecto que llamaremos dockerfile desde el que se va a montar la imagen, en esta archivo hay que poner:
+**FROM openjdk:11** //hay que mirar que versión de Java estamos usando y ponerlo
+**VOLUME /tmp** //esto siempre igual
+**EXPOSE 2222** //aquí avisar del puerto donde está
+**ADD ./target/com.proyectos.grupo01-0.0.1-SNAPSHOT.jar gestion-usuarios.jar** //esta es la ruta donde está el archivo .jar en nuestro proyecto, una vez hayamos hecho el primer paso, hacemos en el IDE refresh en la carpeta target y ahí estará el archivo .jar, laparte de "gestion-usuarios.jar" es el nombre que se le pone al lado para abreviar el nombre del archivo.
+**ENTRYPOINT ["java", "-jar", "/gestion-usuarios.jar"]**   //los corchetes y las comillas son necesarios, ponemos que estamos con java, el tipo de archivo y finalmente el archivo con la barra.
+
 
 
 
